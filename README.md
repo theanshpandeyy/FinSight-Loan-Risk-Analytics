@@ -63,6 +63,8 @@ Three interactive pages:
 - **Credit Risk Analysis** – Grade, term, income, FICO and DTI risk.
 - **Financial Performance** – Repayment, interest, outstanding principal and recoveries.
 
+**[View / Download Power BI Dashboard (PDF)](https://github.com/theanshpandeyy/FinSight-Loan-Risk-Analytics/blob/main/FinSight_Dashboard.pdf)**
+
 ## Tools & Technologies
 
 Python | Pandas | MySQL | SQL | Power BI | DAX | Excel | GitHub
